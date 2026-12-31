@@ -3,5 +3,6 @@ members = [
     "esp-hal-smartled",
     "esp-hal-buzzer",
     "es8389",
+    "esp-hal-packet-buf",
 ]
 resolver = "3"
